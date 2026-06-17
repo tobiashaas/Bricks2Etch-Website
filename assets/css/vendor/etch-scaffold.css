@@ -1,0 +1,30 @@
+/* ============================================================
+   Etch structural scaffolding — PROVISIONAL · DO NOT MIGRATE.
+   These rules are NATIVE in Etch for data-etch-element="section"
+   and "container" (just like the ACSS engine in automatic.css).
+   They are mirrored here ONLY so the standalone prototype matches
+   Etch's box model. On the live site Etch supplies them — so the
+   markup carries the data-etch-element attributes (which migrate),
+   while these styles do not.
+   ============================================================ */
+:where([data-etch-element="section"]) {
+  inline-size: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+:where([data-etch-element="container"]) {
+  inline-size: 100%;
+  display: flex;
+  flex-direction: column;
+  max-inline-size: var(--content-width, 1366px);
+  align-self: center;
+  margin-inline: auto;
+}
+
+/* ACSS default section spacing — PROVISIONAL (native in ACSS via its
+   `section` rules). Block = section padding, inline = page gutter. */
+:where([data-etch-element="section"]) {
+  padding-block: var(--section-padding-block);
+  padding-inline: var(--gutter);
+}

@@ -1,4 +1,4 @@
-/* File: automatic.css - Version: 4.0.0-rc-1 - Generated: 2026-06-15 16:07:45 */
+/* File: automatic.css - Version: 4.0.0-rc-3 - Generated: 2026-06-17 22:54:00 */
 /* Color Scheme */
 :root {
   color-scheme: light dark;
@@ -17,7 +17,7 @@
   box-sizing: border-box;
 }
 body {
-  min-block-size: 100vh;
+  min-block-size: 100svh;
 }
 input, button, textarea, select {
   font: inherit;
@@ -541,7 +541,7 @@ h6 {
     --icon-color: var(--icon-color-hover, var(--primary));
     --icon-background: var(--icon-background-hover, var(--primary-hover));
   }
-  :where(a:has(> svg, > i)):hover {
+  :where(a, button):has(> svg, > i):hover {
     --icon-color: var(--icon-color-hover, var(--primary));
     --icon-background: var(--icon-background-hover, var(--primary-hover));
   }
@@ -1220,6 +1220,7 @@ h6 {
     object-position: var(--bg-object-position, center);
     inline-size: 100%;
     block-size: 100%;
+    border-radius: var(--bg-radius, 0);
   }
 }
 @layer acss-layer-utilities {
@@ -1268,6 +1269,23 @@ h6 {
 .content-grid:is([class*="padding--"], [class*="section--"], [class*="header--"]) {
   padding-inline: 0;
 }
+:where(section:not(section section)):not(.content-grid--off, .pswp__scroll-wrap) {
+  --full: minmax(var(--gutter), 1fr);
+  padding-inline: 0;
+  column-gap: 0 !important;
+  display: grid !important;
+  grid-template-columns: [full-start] var(--full) [feature-max-start] minmax(0, var(--feature-max-width, 100px)) [feature-start] minmax(0, var(--feature-width, 50px)) [content-start] min(var(--content-width), 100% - var(--gutter) * 2) [content-end] minmax(0, var(--feature-width, 50px)) [feature-end] minmax(0, var(--feature-max-width, 100px)) [feature-max-end] var(--full) [full-end];
+}
+:where(section:not(section section)):not(.content-grid--off, .pswp__scroll-wrap) > :not(.content--feature, .content--feature-max, .content--full, .content--full-safe) {
+  width: 100%;
+  max-width: 100%;
+}
+:where(section:not(section section)):not(.content-grid--off, .pswp__scroll-wrap) > :where(:not(.content--feature, .content--feature-max, .content--full, .content--full-safe)) {
+  grid-column: content;
+}
+:where(section:not(section section)):where(.content-grid--off, .pswp__scroll-wrap) {
+  padding-inline: var(--gutter);
+}
 /* Feat: Smart Spacing */
 body :where(p, h1, h2, h3, h4, h5, h6, ul, ol, li) {
   margin-block: 0;
@@ -1276,7 +1294,7 @@ body :where(p, h1, h2, h3, h4, h5, h6, ul, ol, li) {
   margin-block: 0;
 }
 .smart-spacing {
-  gap: 0 !important;
+  row-gap: 0 !important;
 }
 .smart-spacing > * + * {
   margin-block-start: var(--flow-spacing, initial);

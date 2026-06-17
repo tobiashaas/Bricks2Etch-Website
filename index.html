@@ -15,6 +15,8 @@
 <link rel="stylesheet" href="assets/css/tokens/ds-base.css">
 <link rel="stylesheet" href="assets/css/tokens/acss-tokens.css">
 <link rel="stylesheet" href="assets/css/ds.css">
+<!-- Etch structural scaffolding (provisional; native in Etch, not migrated) -->
+<link rel="stylesheet" href="assets/css/vendor/etch-scaffold.css">
 <!-- Marketing styles -->
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
@@ -24,7 +26,7 @@
 
   <!-- ── NAV ─────────────────────────────────────────────── -->
   <header class="mkt-nav">
-    <div class="mkt-container mkt-nav__inner">
+    <div class="mkt-nav__inner" data-etch-element="container">
       <a class="mkt-brand" href="#top"><img src="assets/img/etch-icon.svg" alt="" width="30" height="30" style="border-radius:7px"><span class="mkt-wordmark">Bricks<em>2</em>Etch</span></a>
       <nav class="mkt-nav__links">
         <a class="mkt-nav__link" href="#features">Features</a>
@@ -40,8 +42,8 @@
   </header>
 
   <!-- ── HERO ────────────────────────────────────────────── -->
-  <section class="mkt-hero" id="top">
-    <div class="mkt-container mkt-hero__grid">
+  <section class="mkt-hero" id="top" data-etch-element="section">
+    <div class="mkt-hero__grid" data-etch-element="container">
       <div class="mkt-hero__copy">
         <span class="mkt-eyebrow"><i data-lucide="arrow-right-left"></i>The only Bricks → Etch migration</span>
         <h1 class="mkt-hero__title">From Bricks to Etch — <span class="mkt-hero__grad">without rebuilding from scratch.</span></h1>
@@ -74,9 +76,9 @@
   </section>
 
   <!-- ── FEATURES ────────────────────────────────────────── -->
-  <section class="mkt-section" id="features">
-    <div class="mkt-container">
-      <div class="mkt-section__head">
+  <section class="mkt-section" id="features" data-etch-element="section">
+    <div data-etch-element="container">
+      <div class="mkt-section__head mkt-section__head--center">
         <span class="mkt-eyebrow">Features</span>
         <h2 class="mkt-section__title">Everything you need to move Bricks sites to Etch</h2>
         <p class="mkt-section__lead">
@@ -100,9 +102,9 @@
   </section>
 
   <!-- ── HOW IT WORKS ────────────────────────────────────── -->
-  <section class="mkt-section mkt-section--alt" id="how">
-    <div class="mkt-container">
-      <div class="mkt-section__head">
+  <section class="mkt-section mkt-section--alt" id="how" data-etch-element="section">
+    <div data-etch-element="container">
+      <div class="mkt-section__head mkt-section__head--center">
         <span class="mkt-eyebrow"><i data-lucide="mouse-pointer-click"></i>How it works</span>
         <h2 class="mkt-section__title">The whole migration, in one guided wizard</h2>
         <p class="mkt-section__lead">This is the actual plugin. It’s playing through the workflow on its own — click any step to take over.</p>
@@ -142,8 +144,8 @@
   </section>
 
   <!-- ── BENEFITS ────────────────────────────────────────── -->
-  <section class="mkt-section mkt-section--alt" id="benefits">
-    <div class="mkt-container mkt-benefits">
+  <section class="mkt-section mkt-section--alt" id="benefits" data-etch-element="section">
+    <div class="mkt-benefits" data-etch-element="container">
       <div class="mkt-benefits__main">
         <span class="mkt-eyebrow">Benefits</span>
         <h2 class="mkt-section__title">Why Bricks2Etch exists</h2>
@@ -171,9 +173,9 @@
   </section>
 
   <!-- ── PRICING ─────────────────────────────────────────── -->
-  <section class="mkt-section" id="pricing">
-    <div class="mkt-container">
-      <div class="mkt-section__head">
+  <section class="mkt-section" id="pricing" data-etch-element="section">
+    <div data-etch-element="container">
+      <div class="mkt-section__head mkt-section__head--center">
         <span class="mkt-eyebrow">Pricing</span>
         <h2 class="mkt-section__title">Migrate Bricks to Etch — pay once, use unlimited</h2>
         <p class="mkt-section__lead">No subscriptions, no feature tiers — just Bricks2Etch LTD, built for serious migrations.</p>
@@ -211,9 +213,9 @@
   </section>
 
   <!-- ── FAQ ─────────────────────────────────────────────── -->
-  <section class="mkt-section mkt-section--alt" id="faq">
-    <div class="mkt-container mkt-faq">
-      <div class="mkt-section__head mkt-section__head--left">
+  <section class="mkt-section mkt-section--alt" id="faq" data-etch-element="section">
+    <div class="mkt-faq" data-etch-element="container">
+      <div class="mkt-section__head">
         <span class="mkt-eyebrow">FAQ</span>
         <h2 class="mkt-section__title">Got questions? We’ve got answers.</h2>
       </div>
@@ -247,8 +249,8 @@
   </section>
 
   <!-- ── FOOTER ──────────────────────────────────────────── -->
-  <footer class="mkt-footer" id="footer">
-    <div class="mkt-container mkt-footer__inner">
+  <footer class="mkt-footer" id="footer" data-etch-element="section">
+    <div class="mkt-footer__inner" data-etch-element="container">
       <div class="mkt-footer__brand">
         <a class="mkt-brand" href="#top"><img src="assets/img/etch-icon.svg" alt="" width="28" height="28" style="border-radius:6px"><span class="mkt-wordmark">Bricks<em>2</em>Etch</span></a>
         <p class="mkt-footer__tag">The first and only Bricks → Etch migration plugin for WordPress.</p>
@@ -269,7 +271,7 @@
         </div>
       </div>
     </div>
-    <div class="mkt-container mkt-footer__base">
+    <div class="mkt-footer__base" data-etch-element="container">
       <span>Copyright © 2026 Bricks2Etch</span>
       <span class="mkt-footer__made">Built for serious WordPress migrations</span>
     </div>
