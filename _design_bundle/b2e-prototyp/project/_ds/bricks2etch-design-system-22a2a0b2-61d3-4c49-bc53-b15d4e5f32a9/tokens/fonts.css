@@ -1,0 +1,13 @@
+/* ============================================================
+   Bricks2Etch — Webfonts (self-hosted, matches the product)
+   Clash Grotesk Variable (Fontshare, OFL) — one woff2 covers
+   weights 200..700. Used for everything. Mono = system stack.
+   ============================================================ */
+
+@font-face {
+  font-family: 'Clash Grotesk';
+  src: url('../assets/fonts/ClashGrotesk-Variable.woff2') format('woff2');
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}

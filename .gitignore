@@ -1,0 +1,18 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Dependencies / build
+node_modules/
+dist/
+
+# Secrets & local config — never commit API tokens (e.g. Motion+)
+.env
+.env.*
+.mcp.json
+.mcp.local.json
+.claude/settings.local.json
+
+# Logs
+*.log
+npm-debug.log*

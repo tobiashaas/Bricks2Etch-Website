@@ -1,0 +1,1353 @@
+/* File: automatic.css - Version: 4.0.0-rc-1 - Generated: 2026-06-15 16:07:45 */
+/* Color Scheme */
+:root {
+  color-scheme: light dark;
+}
+.scheme--light {
+  color-scheme: light;
+}
+.scheme--dark {
+  color-scheme: dark;
+}
+/* Feat: Reset */
+:root {
+  interpolate-size: allow-keywords;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+body {
+  min-block-size: 100vh;
+}
+input, button, textarea, select {
+  font: inherit;
+}
+button:not(nav button, [class*="btn--"]) {
+  line-height: var(--btn-line-height);
+  letter-spacing: var(--btn-letter-spacing);
+  text-transform: var(--btn-text-transform);
+  text-decoration: var(--btn-text-decoration);
+  text-align: var(--btn-text-align);
+  font-weight: var(--btn-font-weight);
+  font-style: var(--btn-font-style);
+  font-family: var(--btn-font-family);
+}
+:where(dd) {
+  margin-inline-start: 0;
+}
+/* Custom Fonts: Font 1 */
+@font-face {
+  font-family: "Geist";
+  src: url("/wp-content/uploads/fonts/Geist-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: auto;
+}
+/* Custom Fonts: Font 3 */
+@font-face {
+  font-family: "Clash Grotesk";
+  src: url("/wp-content/uploads/fonts/ClashGrotesk-Medium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: auto;
+}
+:root {
+  --accent-font: Clash Grotesk;
+}
+/* Feat: Body, Heading, or Text Defaults */
+html {
+  font-size: var(--root-font-size) !important;
+}
+/* Feat: Body Defaults */
+:where(body) {
+  font-size: var(--text-m);
+  overflow-x: clip;
+  font-family: var(--text-font-family);
+  color: var(--text-color);
+  line-height: var(--text-line-height);
+  font-weight: var(--text-font-weight);
+  letter-spacing: var(--text-letter-spacing);
+  text-wrap: var(--text-text-wrap);
+  background: var(--body-bg-color);
+  transition: background var(--transition);
+}
+:where(body) p, :where(body) :where(ul:not([class], ol:not([class])) li) {
+  max-inline-size: var(--text-m-length, 60ch);
+  width: 100%;
+}
+:where(p) {
+  line-height: var(--text-line-height, calc(6px + 2.5ex));
+}
+/* Feat: Link Defaults */
+body a:where(:not([class*= btn--])) {
+  color: var(--link-color, var(--primary));
+  font-weight: var(--link-weight, inherit);
+  -webkit-text-decoration: var(--link-decoration, underline);
+  text-decoration: var(--link-decoration, underline);
+  text-underline-offset: var(--link-underline-offset, auto);
+  transition: var(--link-transition, var(--transition));
+}
+@media (hover: hover) and (pointer: fine) {
+  body a:where(:not([class*= btn--])):hover {
+    color: var(--link-color-hover, var(--primary-hover));
+  }
+}
+/* Feat: Heading Defaults */
+h1, :where(.h1), h2, :where(.h2), h3, :where(.h3), h4, :where(.h4), h5, :where(.h5), h6, :where(.h6) {
+  font-family: var(--heading-font-family);
+  color: var(--heading-color);
+  line-height: var(--heading-line-height);
+  font-weight: var(--heading-font-weight);
+  letter-spacing: var(--heading-letter-spacing);
+  max-width: var(--heading-max-width);
+  text-wrap: var(--heading-text-wrap);
+}
+h1 {
+  font-size: var(--h1);
+  max-width: var(--h1-max-width);
+}
+h2 {
+  font-size: var(--h2);
+}
+h3 {
+  font-size: var(--h3);
+}
+h4 {
+  font-size: var(--h4);
+  line-height: var(--h4-line-height);
+}
+h5 {
+  font-size: var(--h5);
+}
+h6 {
+  font-size: var(--h6);
+}
+/* Feat: Blockquote Styling */
+:where(blockquote:where(:not(figure > blockquote)), figure:has(> blockquote), .blockquote):where(:not(:is(:is([class*="-card"] blockquote, figure[class*="-card"], figure[class*="-card"] blockquote)))) {
+  display: flex;
+  flex-direction: column;
+  gap: var(--blockquote-gap);
+  inline-size: 100%;
+  padding: var(--blockquote-padding);
+  gap: var(--blockquote-gap);
+  border-width: var(--blockquote-border-width);
+  border-style: var(--blockquote-border-style);
+  border-color: var(--blockquote-border-color);
+  border-radius: var(--blockquote-border-radius);
+  background: var(--blockquote-background);
+  box-shadow: var(--blockquote-box-shadow);
+}
+:where(blockquote:where(:not(figure > blockquote)), figure:has(> blockquote), .blockquote):where(:not(:is(:is([class*="-card"] blockquote, figure[class*="-card"], figure[class*="-card"] blockquote)))) p {
+  color: var(--blockquote-text-color);
+  font-family: var(--blockquote-text-font-family);
+  font-style: var(--blockquote-text-font-style);
+  font-size: var(--blockquote-text-font-size);
+  font-weight: var(--blockquote-text-font-weight);
+  line-height: var(--blockquote-text-line-height);
+  text-align: var(--blockquote-text-text-align);
+  text-transform: var(--blockquote-text-text-transform);
+}
+:where(blockquote:where(:not(figure > blockquote)), figure:has(> blockquote), .blockquote):where(:not(:is(:is([class*="-card"] blockquote, figure[class*="-card"], figure[class*="-card"] blockquote)))) footer, :where(blockquote:where(:not(figure > blockquote)), figure:has(> blockquote), .blockquote):where(:not(:is(:is([class*="-card"] blockquote, figure[class*="-card"], figure[class*="-card"] blockquote)))) figcaption {
+  display: var(--blockquote-footer-display, flex);
+  flex-direction: var(--blockquote-footer-flex-direction, row);
+  align-items: var(--blockquote-footer-align-items, center);
+  gap: var(--blockquote-footer-gap, calc(var(--content-gap) / 2));
+  padding: var(--blockquote-footer-padding);
+  margin-block: var(--blockquote-footer-margin-block);
+  font-family: var(--blockquote-footer-font-family);
+  font-size: var(--blockquote-footer-font-size);
+  font-weight: var(--blockquote-footer-font-weight);
+  font-style: var(--blockquote-footer-font-style);
+  line-height: var(--blockquote-footer-line-height);
+  text-transform: var(--blockquote-footer-text-transform);
+  color: var(--blockquote-footer-color);
+}
+:where(blockquote:where(:not(figure > blockquote)), figure:has(> blockquote), .blockquote):where(:not(:is(:is([class*="-card"] blockquote, figure[class*="-card"], figure[class*="-card"] blockquote)))) cite, :where(blockquote:where(:not(figure > blockquote)), figure:has(> blockquote), .blockquote):where(:not(:is(:is([class*="-card"] blockquote, figure[class*="-card"], figure[class*="-card"] blockquote)))) figcaption cite {
+  font-family: var(--blockquote-cite-font-family);
+  font-size: var(--blockquote-cite-font-size);
+  font-weight: var(--blockquote-cite-font-weight);
+  font-style: var(--blockquote-cite-font-style);
+  line-height: var(--blockquote-cite-line-height);
+  text-transform: var(--blockquote-cite-text-transform);
+  color: var(--blockquote-cite-color);
+}
+@layer acss-layer-anchors {
+  .btn--primary {
+    --btn-background: var(--primary);
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary-ultra-light);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .btn--primary-dark {
+    --btn-background: var(--primary-dark);
+    --btn-background-hover: var(--primary-ultra-dark);
+    --btn-text-color: var(--primary-ultra-light);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-semi-dark);
+  }
+  .btn--primary-light {
+    --btn-background: var(--primary-ultra-light);
+    --btn-background-hover: var(--primary-light);
+    --btn-text-color: var(--primary);
+    --btn-text-color-hover: var(--primary-ultra-dark);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .btn--primary.btn--outline {
+    --btn-background: transparent;
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-width: 1px;
+    --btn-border-color: var(--primary);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .btn--primary-dark.btn--outline {
+    --btn-background: transparent;
+    --btn-background-hover: var(--primary-dark);
+    --btn-text-color: var(--primary-dark);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-width: 1px;
+    --btn-border-color: var(--primary-dark);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .btn--primary-light.btn--outline {
+    --btn-background: transparent;
+    --btn-background-hover: var(--primary-light);
+    --btn-text-color: var(--primary-light);
+    --btn-text-color-hover: var(--primary-dark);
+    --btn-border-width: 1px;
+    --btn-border-color: var(--primary-light);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .btn--secondary {
+    --btn-background: var(--secondary);
+    --btn-background-hover: var(--secondary-hover);
+    --btn-text-color: var(--secondary-ultra-light);
+    --btn-text-color-hover: var(--secondary-ultra-light);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--secondary-light);
+  }
+  .btn--secondary-dark {
+    --btn-background: var(--secondary-dark);
+    --btn-background-hover: var(--secondary-ultra-dark);
+    --btn-text-color: var(--secondary-ultra-light);
+    --btn-text-color-hover: var(--secondary-ultra-light);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--secondary-semi-dark);
+  }
+  .btn--secondary-light {
+    --btn-background: var(--secondary-ultra-light);
+    --btn-background-hover: var(--secondary-light);
+    --btn-text-color: var(--secondary);
+    --btn-text-color-hover: var(--secondary-ultra-dark);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--secondary-light);
+  }
+  .btn--secondary.btn--outline {
+    --btn-background: transparent;
+    --btn-background-hover: var(--secondary-hover);
+    --btn-text-color: var(--secondary);
+    --btn-text-color-hover: var(--secondary-ultra-light);
+    --btn-border-width: 1px;
+    --btn-border-color: var(--secondary);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--secondary-light);
+  }
+  .btn--secondary-dark.btn--outline {
+    --btn-background: transparent;
+    --btn-background-hover: var(--secondary-dark);
+    --btn-text-color: var(--secondary-dark);
+    --btn-text-color-hover: var(--secondary-ultra-light);
+    --btn-border-width: 1px;
+    --btn-border-color: var(--secondary-dark);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--secondary-light);
+  }
+  .btn--secondary-light.btn--outline {
+    --btn-background: transparent;
+    --btn-background-hover: var(--secondary-light);
+    --btn-text-color: var(--secondary-light);
+    --btn-text-color-hover: var(--secondary-dark);
+    --btn-border-width: 1px;
+    --btn-border-color: var(--secondary-light);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--secondary-light);
+  }
+  [class*="btn--"]:where(:not(.btn--none, .wp-block-button)), [class*="btn--"].wp-block-button > .wp-block-button__link {
+    background: var(--btn-background);
+    color: var(--btn-text-color);
+    padding-block: var(--btn-padding-block);
+    padding-inline: var(--btn-padding-inline);
+    inline-size: var(--btn-width, auto);
+    min-inline-size: var(--btn-min-width);
+    line-height: var(--btn-line-height);
+    font-family: var(--btn-font-family);
+    font-size: var(--btn-font-size, var(--text-m));
+    font-weight: var(--btn-font-weight);
+    font-style: var(--btn-font-style);
+    text-transform: var(--btn-text-transform);
+    letter-spacing: var(--btn-letter-spacing);
+    text-decoration: var(--btn-text-decoration);
+    border-width: var(--btn-border-width);
+    border-style: var(--btn-border-style);
+    border-radius: var(--btn-border-radius);
+    border-color: var(--btn-border-color);
+    transition: var(--btn-transition, var(--transition));
+    justify-content: var(--btn-justify-content, center);
+    align-items: var(--btn-align-items, center);
+    text-align: var(--btn-text-align, center);
+    display: var(--btn-display, inline-flex);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    [class*="btn--"]:where(:not(.btn--none, .wp-block-button)):hover, [class*="btn--"].wp-block-button > .wp-block-button__link:hover {
+      background: var(--btn-background-hover);
+      color: var(--btn-text-color-hover);
+      border-color: var(--btn-border-color-hover);
+      text-decoration: var(--btn-text-decoration-hover);
+    }
+  }
+  [class*="btn--"]:where(:not(.btn--none, .wp-block-button)):where(:focus-visible), [class*="btn--"].wp-block-button > .wp-block-button__link:where(:focus-visible) {
+    outline-style: solid;
+    outline-color: var(--focus-color);
+    outline-width: var(--focus-width);
+    outline-offset: var(--focus-offset);
+  }
+  @media (max-width: 30rem) {
+    [class*="btn--"]:where(:not(.btn--none, .wp-block-button)), [class*="btn--"].wp-block-button > .wp-block-button__link {
+      --btn-width: 100%;
+      --btn-min-width: 100%;
+    }
+  }
+  .btn--xs {
+    --btn-font-size: var(--text-xs);
+  }
+  .btn--s {
+    --btn-font-size: var(--text-s);
+  }
+  .btn--m {
+    --btn-font-size: var(--text-m);
+  }
+  .btn--l {
+    --btn-font-size: var(--text-l);
+  }
+  .btn--xl {
+    --btn-font-size: var(--text-xl);
+  }
+  .btn--xxl {
+    --btn-font-size: var(--text-xxl);
+  }
+  .btn--none {
+    background: none;
+    border: none;
+  }
+}
+@layer acss-layer-cards {
+  .card {
+    color-scheme: inherit;
+    display: var(--card-display, flex) !important;
+    flex-direction: var(--card-flex-direction, column);
+    position: relative;
+    overflow: var(--card-overflow, clip);
+    background-clip: padding-box;
+    transition: var(--card-transition, var(--transition));
+    font-size: var(--card-text-size, var(--text-s));
+    border-width: var(--card-border-width, var(--border-width));
+    border-style: var(--card-border-style, var(--border-style));
+    border-color: var(--card-border-color, transparent);
+    border-radius: var(--card-radius, var(--radius, 0));
+    padding: var(--card-padding, var(--space-m));
+    gap: var(--card-gap, var(--content-gap));
+    background: var(--card-background, var(--white));
+    color: var(--card-text-color, var(--text-dark));
+    line-height: var(--card-line-height, inherit);
+    box-shadow: var(--card-shadow, none);
+  }
+  .card :where([class*="__media"]:not([class*="wrapper"])) {
+    border-radius: var(--card-media-radius, var(--radius, 0));
+    aspect-ratio: var(--card-media-aspect-ratio, 16/9);
+    object-fit: var(--card-media-object-fit, fill);
+    overflow: clip;
+    inline-size: 100%;
+  }
+  .card :where([class*="__media"]:not([class*="wrapper"])) img {
+    object-fit: var(--card-media-object-fit, fill);
+  }
+  .card :where(img[class*="__avatar"]:not([class*="wrapper"])), .card :where([class*="__avatar"] img) {
+    border-radius: var(--card-avatar-radius, 50vw);
+    border-width: var(--card-avatar-border-width, 0);
+    border-style: var(--card-avatar-border-style, solid);
+    border-color: var(--card-avatar-border-color, transparent);
+    inline-size: var(--card-avatar-size, 48px);
+    block-size: var(--card-avatar-size, 48px);
+    align-self: center;
+    aspect-ratio: var(--card-avatar-aspect-ratio, 1);
+    object-fit: cover;
+    overflow: clip;
+  }
+  .card :where(img[class*="__avatar"]:not([class*="wrapper"])) img, .card :where([class*="__avatar"] img) img {
+    object-fit: cover;
+  }
+  .card :is(h1, h2, h3, h4, h5, h6) {
+    font-size: var(--card-heading-size, var(--h3));
+    color: var(--card-heading-color, var(--text-dark));
+  }
+  .card a:where(:not(h1 a, h2 a, h3 a, h4 a, h5 a, h6 a, [class*="btn--"], [data-icon])) {
+    --link-color: var(--card-link-color, var(--primary));
+    --link-color-hover: var(--card-link-color-hover, var(--primary-hover));
+  }
+  .card :where([data-icon]) {
+    --icon-radius: var(--card-icon-radius, var(--radius, 0));
+    --icon-size: var(--card-icon-size, 48px);
+    --icon-color: var(--card-icon-color, var(--icon-color, var(--text-dark)));
+  }
+  .card [class*="btn--"] {
+    --btn-font-size: var(--card-button-font-size, var(--text-s));
+    --btn-background: var(--primary);
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary-ultra-light);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .card:where([class*="--light"]) {
+    color-scheme: light;
+  }
+  .card:where([class*="--dark"]) {
+    color-scheme: dark;
+  }
+}
+@layer acss-layer-icons {
+  [data-icon]:is(svg, i, a) {
+    color-scheme: var(--icon-scheme, default);
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    box-sizing: content-box;
+    color: var(--icon-color, var(--neutral-dark));
+    font-size: var(--icon-size);
+    height: var(--icon-height, var(--icon-size, 24px));
+    width: var(--icon-width, var(--icon-size, 24px));
+    transition: var(--icon-transition, var(--transition));
+    box-shadow: var(--icon-shadow, none);
+    overflow: visible;
+  }
+  [data-icon]:is(i)::before {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    font-size: var(--icon-size);
+  }
+  [data-icon] svg {
+    color: var(--icon-color);
+  }
+  [data-icon]:is(a):hover, a:hover [data-icon], [data-icon] [data-icon-hover]:hover, [data-icon] [data-icon-hover]:hover [data-icon] {
+    --icon-background: var(--icon-background-hover);
+    --icon-color: var(--icon-color-hover);
+    --icon-border-color: var(--icon-border-color-hover);
+  }
+  .icon--xs, [data-icon-size="xs"] {
+    --icon-size: var(--icon-size-xs);
+    --icon-padding: var(--icon-padding-xs);
+  }
+  .icon--s, [data-icon-size="s"] {
+    --icon-size: var(--icon-size-s);
+    --icon-padding: var(--icon-padding-s);
+  }
+  .icon--m, [data-icon-size="m"] {
+    --icon-size: var(--icon-size-m);
+    --icon-padding: var(--icon-padding-m);
+  }
+  .icon--l, [data-icon-size="l"] {
+    --icon-size: var(--icon-size-l);
+    --icon-padding: var(--icon-padding-l);
+  }
+  .icon--xl, [data-icon-size="xl"] {
+    --icon-size: var(--icon-size-xl);
+    --icon-padding: var(--icon-padding-xl);
+  }
+  .icon--2xl, [data-icon-size="2xl"] {
+    --icon-size: var(--icon-size-2xl);
+    --icon-padding: var(--icon-padding-2xl);
+  }
+  .icon--boxed, [data-icon-style="boxed"] {
+    padding: var(--icon-padding, 12px);
+    border-width: var(--icon-border-width, 0);
+    border-style: var(--icon-border-style, solid);
+    border-radius: var(--icon-radius, var(--radius));
+    background: var(--icon-background, var(--neutral-ultra-light));
+    border-color: var(--icon-border-color, transparent);
+  }
+  .icon--plain, [data-icon-style="plain"] {
+    --icon-background: transparent;
+    --icon-border-width: 0;
+    --icon-padding: 0;
+  }
+  :is([data-icon-list], .icon-list) {
+    display: flex;
+    flex-direction: column;
+    gap: var(--icon-list-gap, 1em);
+  }
+  :is([data-icon-list], .icon-list) :where(svg, i) {
+    --icon-size: var(--icon-list-icon-size, 1em);
+    position: relative;
+    translate: var(--icon-inline-offset, 0) var(--icon-block-offset, 0);
+    flex-shrink: 0;
+  }
+  :is([data-icon-list], .icon-list) :where(svg, i):is(svg, i, a) {
+    color-scheme: var(--icon-scheme, default);
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    box-sizing: content-box;
+    color: var(--icon-color, var(--neutral-dark));
+    font-size: var(--icon-size);
+    height: var(--icon-height, var(--icon-size, 24px));
+    width: var(--icon-width, var(--icon-size, 24px));
+    transition: var(--icon-transition, var(--transition));
+    box-shadow: var(--icon-shadow, none);
+    overflow: visible;
+  }
+  :is([data-icon-list], .icon-list) :where(svg, i):is(i)::before {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    font-size: var(--icon-size);
+  }
+  :is([data-icon-list], .icon-list) :where(svg, i) svg {
+    color: var(--icon-color);
+  }
+  :is([data-icon-list], .icon-list) :where(svg, i):is(a):hover, a:hover :is([data-icon-list], .icon-list) :where(svg, i), :is([data-icon-list], .icon-list) :where(svg, i) [data-icon-hover]:hover, :is([data-icon-list], .icon-list) :where(svg, i) [data-icon-hover]:hover [data-icon] {
+    --icon-background: var(--icon-background-hover);
+    --icon-color: var(--icon-color-hover);
+    --icon-border-color: var(--icon-border-color-hover);
+  }
+  :is([data-icon-list], .icon-list) a:hover {
+    --icon-color: var(--icon-color-hover, var(--primary));
+    --icon-background: var(--icon-background-hover, var(--primary-hover));
+  }
+  :where(a:has(> svg, > i)):hover {
+    --icon-color: var(--icon-color-hover, var(--primary));
+    --icon-background: var(--icon-background-hover, var(--primary-hover));
+  }
+}
+@layer acss-layer-utilities {
+  /* Scroll offset */
+  [id] {
+    scroll-margin-top: var(--offset, 0);
+  }
+  /* Feat: Smooth Scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+  .hidden-accessible {
+    position: absolute !important;
+    inline-size: 1px !important;
+    block-size: 1px !important;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(100%);
+    white-space: nowrap;
+    /* added line */
+    border: 0;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html:focus-within {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      -webkit-animation-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      -webkit-animation-iteration-count: 1 !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+  .skip-link {
+    position: absolute !important;
+    inset-block-start: 1rem;
+    inset-inline-start: 1rem;
+    transform: translateY(-250%);
+    --btn-min-width: fit-content;
+    z-index: 100;
+    background: var(--btn-background);
+    color: var(--btn-text-color);
+    padding-block: var(--btn-padding-block);
+    padding-inline: var(--btn-padding-inline);
+    inline-size: var(--btn-width, auto);
+    min-inline-size: var(--btn-min-width);
+    line-height: var(--btn-line-height);
+    font-family: var(--btn-font-family);
+    font-size: var(--btn-font-size, var(--text-m));
+    font-weight: var(--btn-font-weight);
+    font-style: var(--btn-font-style);
+    text-transform: var(--btn-text-transform);
+    letter-spacing: var(--btn-letter-spacing);
+    text-decoration: var(--btn-text-decoration);
+    border-width: var(--btn-border-width);
+    border-style: var(--btn-border-style);
+    border-radius: var(--btn-border-radius);
+    border-color: var(--btn-border-color);
+    transition: var(--btn-transition, var(--transition));
+    justify-content: var(--btn-justify-content, center);
+    align-items: var(--btn-align-items, center);
+    text-align: var(--btn-text-align, center);
+    display: var(--btn-display, inline-flex);
+    --btn-background: var(--primary);
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary-ultra-light);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .skip-link:hover {
+      background: var(--btn-background-hover);
+      color: var(--btn-text-color-hover);
+      border-color: var(--btn-border-color-hover);
+      text-decoration: var(--btn-text-decoration-hover);
+    }
+  }
+  .skip-link:where(:focus-visible) {
+    outline-style: solid;
+    outline-color: var(--focus-color);
+    outline-width: var(--focus-width);
+    outline-offset: var(--focus-offset);
+  }
+  .skip-link:focus-visible {
+    transform: translateY(0);
+  }
+  /* Feat: Focus Styles */
+  :focus {
+    outline: none;
+    box-shadow: none;
+  }
+  :focus-visible {
+    outline-style: solid;
+    outline-color: var(--focus-color);
+    outline-width: var(--focus-width);
+    outline-offset: var(--focus-offset);
+  }
+  @supports not selector(:focus-visible) {
+    :focus {
+      outline-style: solid;
+      outline-color: var(--focus-color);
+      outline-width: var(--focus-width);
+      outline-offset: var(--focus-offset);
+    }
+  }
+  body:not(.content-offset--off):not(:has(header:is([data-sticky-header="0"]))) main > *:first-child > *:first-child {
+    margin-block-start: var(--header-height);
+  }
+  /* Feat: Default Section Styles */
+  :where(section:not(section section)) {
+    display: flex;
+    flex-direction: column;
+    padding-block: var(--section-padding-block);
+    padding-inline: var(--gutter);
+  }
+  :where(body > header) {
+    padding-block: var(--space-xs);
+    padding-inline: var(--gutter);
+  }
+  :where(body > footer) {
+    padding-block: var(--section-padding-block);
+    padding-inline: var(--gutter);
+  }
+  .bg--ultra-light {
+    background: var(--bg-ultra-light);
+  }
+  .bg--light {
+    background: var(--bg-light);
+  }
+  .bg--dark {
+    background: var(--bg-dark);
+  }
+  .bg--ultra-dark {
+    background: var(--bg-ultra-dark);
+  }
+  .text--light {
+    color: var(--text-light);
+  }
+  .text--light-muted {
+    color: var(--text-light-muted);
+  }
+  .text--dark {
+    color: var(--text-dark);
+  }
+  .text--dark-muted {
+    color: var(--text-dark-muted);
+  }
+  :where(.bg--ultra-light) {
+    --relative-text-color: var(--bg-ultra-light-text);
+    color: var(--relative-text-color, inherit);
+  }
+  :where(.bg--light) {
+    --relative-text-color: var(--bg-light-text);
+    color: var(--relative-text-color, inherit);
+  }
+  :where(.bg--dark) {
+    --relative-text-color: var(--bg-dark-text);
+    color: var(--relative-text-color, inherit);
+  }
+  :where(.bg--ultra-dark) {
+    --relative-text-color: var(--bg-ultra-dark-text);
+    color: var(--relative-text-color, inherit);
+  }
+  .bg--ultra-light :where(h1, h2, h3, h4, h5, h6) {
+    color: var(--relative-heading-color, inherit);
+  }
+  .bg--light :where(h1, h2, h3, h4, h5, h6) {
+    color: var(--relative-heading-color, inherit);
+  }
+  .bg--dark :where(h1, h2, h3, h4, h5, h6) {
+    color: var(--relative-heading-color, inherit);
+  }
+  .bg--ultra-dark :where(h1, h2, h3, h4, h5, h6) {
+    color: var(--relative-heading-color, inherit);
+  }
+  .bg--ultra-light {
+    --relative-heading-color: var(--bg-ultra-light-heading);
+  }
+  .bg--light {
+    --relative-heading-color: var(--bg-light-heading);
+  }
+  .bg--dark {
+    --relative-heading-color: var(--bg-dark-heading);
+  }
+  .bg--ultra-dark {
+    --relative-heading-color: var(--bg-ultra-dark-heading);
+  }
+  .bg--ultra-light [class*="btn--"]:not(.unrelate) {
+    --btn-background: var(--primary);
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary-ultra-light);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .bg--ultra-light [class*="btn--"]:not(.unrelate).btn--outline {
+    --btn-background: transparent;
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-width: 1px;
+    --btn-border-color: var(--primary);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .bg--light [class*="btn--"]:not(.unrelate) {
+    --btn-background: var(--primary);
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary-ultra-light);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .bg--light [class*="btn--"]:not(.unrelate).btn--outline {
+    --btn-background: transparent;
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-width: 1px;
+    --btn-border-color: var(--primary);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .bg--dark [class*="btn--"]:not(.unrelate) {
+    --btn-background: var(--primary);
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary-ultra-light);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .bg--dark [class*="btn--"]:not(.unrelate).btn--outline {
+    --btn-background: transparent;
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-width: 1px;
+    --btn-border-color: var(--primary);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .bg--ultra-dark [class*="btn--"]:not(.unrelate) {
+    --btn-background: var(--primary);
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary-ultra-light);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-color: var(--btn-background);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .bg--ultra-dark [class*="btn--"]:not(.unrelate).btn--outline {
+    --btn-background: transparent;
+    --btn-background-hover: var(--primary-hover);
+    --btn-text-color: var(--primary);
+    --btn-text-color-hover: var(--primary-ultra-light);
+    --btn-border-width: 1px;
+    --btn-border-color: var(--primary);
+    --btn-border-color-hover: var(--btn-background-hover);
+    --focus-color: var(--primary-light);
+  }
+  .bg--ultra-light {
+    --icon-scheme: var(--bg-ultra-light-icon);
+  }
+  .bg--light {
+    --icon-scheme: var(--bg-light-icon);
+  }
+  .bg--dark {
+    --icon-scheme: var(--bg-dark-icon);
+  }
+  .bg--ultra-dark {
+    --icon-scheme: var(--bg-ultra-dark-icon);
+  }
+  /* Feat: Section Padding */
+  .section--xs {
+    padding-block: var(--section-space-xs);
+    padding-inline: var(--gutter);
+  }
+  .section--s {
+    padding-block: var(--section-space-s);
+    padding-inline: var(--gutter);
+  }
+  .section--s-to-xs {
+    padding-block: var(--section-space-s-to-xs);
+    padding-inline: var(--gutter);
+  }
+  .section--m {
+    padding-block: var(--section-space-m);
+    padding-inline: var(--gutter);
+  }
+  .section--m-to-s {
+    padding-block: var(--section-space-m-to-s);
+    padding-inline: var(--gutter);
+  }
+  .section--m-to-xs {
+    padding-block: var(--section-space-m-to-xs);
+    padding-inline: var(--gutter);
+  }
+  .section--l {
+    padding-block: var(--section-space-l);
+    padding-inline: var(--gutter);
+  }
+  .section--l-to-m {
+    padding-block: var(--section-space-l-to-m);
+    padding-inline: var(--gutter);
+  }
+  .section--l-to-s {
+    padding-block: var(--section-space-l-to-s);
+    padding-inline: var(--gutter);
+  }
+  .section--l-to-xs {
+    padding-block: var(--section-space-l-to-xs);
+    padding-inline: var(--gutter);
+  }
+  .section--xl {
+    padding-block: var(--section-space-xl);
+    padding-inline: var(--gutter);
+  }
+  .section--xl-to-l {
+    padding-block: var(--section-space-xl-to-l);
+    padding-inline: var(--gutter);
+  }
+  .section--xl-to-m {
+    padding-block: var(--section-space-xl-to-m);
+    padding-inline: var(--gutter);
+  }
+  .section--xl-to-s {
+    padding-block: var(--section-space-xl-to-s);
+    padding-inline: var(--gutter);
+  }
+  .section--xl-to-xs {
+    padding-block: var(--section-space-xl-to-xs);
+    padding-inline: var(--gutter);
+  }
+  .section--xxl {
+    padding-block: var(--section-space-xxl);
+    padding-inline: var(--gutter);
+  }
+  .section--xxl-to-xl {
+    padding-block: var(--section-space-xxl-to-xl);
+    padding-inline: var(--gutter);
+  }
+  .section--xxl-to-l {
+    padding-block: var(--section-space-xxl-to-l);
+    padding-inline: var(--gutter);
+  }
+  .section--xxl-to-m {
+    padding-block: var(--section-space-xxl-to-m);
+    padding-inline: var(--gutter);
+  }
+  .section--xxl-to-s {
+    padding-block: var(--section-space-xxl-to-s);
+    padding-inline: var(--gutter);
+  }
+  .section--xxl-to-xs {
+    padding-block: var(--section-space-xxl-to-xs);
+    padding-inline: var(--gutter);
+  }
+  .section--none {
+    padding-block: 0;
+    padding-inline: var(--gutter);
+  }
+  .header--xs {
+    padding-block: var(--space-xs);
+    padding-inline: var(--gutter);
+  }
+  .header--s {
+    padding-block: var(--space-s);
+    padding-inline: var(--gutter);
+  }
+  .header--m {
+    padding-block: var(--space-m);
+    padding-inline: var(--gutter);
+  }
+  .header--l {
+    padding-block: var(--space-l);
+    padding-inline: var(--gutter);
+  }
+  .header--xl {
+    padding-block: var(--space-xl);
+    padding-inline: var(--gutter);
+  }
+  .header--xxl {
+    padding-block: var(--space-xxl);
+    padding-inline: var(--gutter);
+  }
+  /* Feat: Overlays */
+  [class*="overlay--"], .overlay {
+    position: relative;
+    z-index: 0;
+    isolation: isolate;
+  }
+  [class*="overlay--"]::before, .overlay::before {
+    content: "";
+    background: var(--overlay-color, rgba(0, 0, 0, 0.7));
+    position: absolute;
+    inset: 0;
+    z-index: var(--overlay-z-index, -1);
+  }
+  figure:where(:has(> img, > picture, > svg, > video, > iframe)):where(.overlay), figure:where(:has(> img, > picture, > svg, > video, > iframe)):where([class*="overlay--"]) {
+    --overlay-z-index: 0;
+  }
+  :is(.text--xxl, .text--xl, .text--l, .text--m, .text--s, .text--xs) {
+    font-family: var(--text-font-family);
+    line-height: var(--text-line-height);
+    font-weight: var(--text-font-weight);
+    letter-spacing: var(--text-letter-spacing);
+    text-wrap: var(--text-text-wrap);
+  }
+  .text--xxl {
+    font-size: var(--text-xxl);
+  }
+  .text--xxl:is(p, li, blockquote, h1, h2, h3, h4, h5, h6, span, strong, cite) {
+    max-width: var(--text-xxl-max-width);
+  }
+  .text--xl {
+    font-size: var(--text-xl);
+  }
+  .text--xl:is(p, li, blockquote, h1, h2, h3, h4, h5, h6, span, strong, cite) {
+    max-width: var(--text-xl-max-width);
+  }
+  .text--l {
+    font-size: var(--text-l);
+  }
+  .text--l:is(p, li, blockquote, h1, h2, h3, h4, h5, h6, span, strong, cite) {
+    max-width: var(--text-l-max-width);
+  }
+  .text--m {
+    font-size: var(--text-m);
+    line-height: var(--text-m-line-height);
+  }
+  .text--m:is(p, li, blockquote, h1, h2, h3, h4, h5, h6, span, strong, cite) {
+    max-width: var(--text-m-max-width);
+  }
+  .text--s {
+    font-size: var(--text-s);
+  }
+  .text--s:is(p, li, blockquote, h1, h2, h3, h4, h5, h6, span, strong, cite) {
+    max-width: var(--text-s-max-width);
+  }
+  .text--xs {
+    font-size: var(--text-xs);
+  }
+  .text--xs:is(p, li, blockquote, h1, h2, h3, h4, h5, h6, span, strong, cite) {
+    max-width: var(--text-xs-max-width);
+  }
+  .h1 {
+    font-size: var(--h1);
+    max-width: var(--h1-max-width);
+  }
+  .h2 {
+    font-size: var(--h2);
+  }
+  .h3 {
+    font-size: var(--h3);
+  }
+  .h4 {
+    font-size: var(--h4);
+    line-height: var(--h4-line-height);
+  }
+  .h5 {
+    font-size: var(--h5);
+  }
+  .h6 {
+    font-size: var(--h6);
+  }
+  body blockquote {
+    text-wrap: pretty;
+  }
+  /* Feat: Position & Sticky */
+  .sticky {
+    position: -webkit-sticky;
+    position: sticky;
+    inset-block-start: var(--sticky-offset, 0);
+  }
+  /* Feat: Width */
+  .width--10 {
+    inline-size: 100%;
+    max-inline-size: calc(var(--content-width) * 0.1);
+  }
+  .width--20 {
+    inline-size: 100%;
+    max-inline-size: calc(var(--content-width) * 0.2);
+  }
+  .width--30 {
+    inline-size: 100%;
+    max-inline-size: calc(var(--content-width) * 0.3);
+  }
+  .width--40 {
+    inline-size: 100%;
+    max-inline-size: calc(var(--content-width) * 0.4);
+  }
+  .width--50 {
+    inline-size: 100%;
+    max-inline-size: calc(var(--content-width) * 0.5);
+  }
+  .width--60 {
+    inline-size: 100%;
+    max-inline-size: calc(var(--content-width) * 0.6);
+  }
+  .width--70 {
+    inline-size: 100%;
+    max-inline-size: calc(var(--content-width) * 0.7);
+  }
+  .width--80 {
+    inline-size: 100%;
+    max-inline-size: calc(var(--content-width) * 0.8);
+  }
+  .width--90 {
+    inline-size: 100%;
+    max-inline-size: calc(var(--content-width) * 0.9);
+  }
+  .width--full {
+    inline-size: 100%;
+    max-inline-size: 100%;
+  }
+  figure[class*="width--"] img {
+    inline-size: 100%;
+  }
+  .width--auto {
+    inline-size: auto !important;
+    max-inline-size: 100%;
+  }
+  .content-width {
+    inline-size: 100%;
+    max-inline-size: var(--content-width);
+    margin-inline: auto;
+  }
+  .content-width--safe {
+    inline-size: 100%;
+    max-inline-size: var(--content-width-safe);
+    margin-inline: auto;
+  }
+  .width--max-content {
+    inline-size: max-content;
+    max-inline-size: 100%;
+  }
+  .width--min-content {
+    inline-size: min-content;
+    max-inline-size: 100%;
+  }
+  .width--fit-content {
+    inline-size: fit-content;
+    max-inline-size: 100%;
+  }
+  /* Feat: Auto Container Gap */
+  :where(section:not(section section)) {
+    gap: var(--container-gap);
+  }
+  /* Feat: Auto Content Gap */
+  :where(section:not(section section)) > :where(div, ul, ol) {
+    gap: var(--content-gap);
+  }
+  /* Feat: Auto Container Gap */
+  :where([data-etch-element="flex-div"]:not(main)) {
+    gap: var(--content-gap);
+  }
+  /* Feat: Auto Grid Gap */
+  section > div:where([class*="grid--"]), :where([class*="grid--"]) {
+    gap: var(--grid-gap);
+  }
+  :where(img:not(header img), figure:not(figure:has(img))) {
+    border-radius: var(--radius);
+  }
+  :root {
+    --transition-duration: 0.3s;
+    --transition-timing: ease-in-out;
+    --transition-delay: 0s;
+    --transition: 0.3s ease-in-out 0s;
+  }
+  :root {
+    --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+    --ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-gentle: cubic-bezier(0.65, 0, 0.35, 1);
+    --ease-bouncy: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --ease-elastic: linear(0, 0.029 1.6%, 0.123 3.5%, 0.651 10.6%, 0.862 14.1%, 1.002 17.7%, 1.046 19.6%, 1.074 21.6%, 1.087 23.9%, 1.086 26.6%, 1.014 38.5%, 0.994 46.3%, 1);
+  }
+  @supports (animation-timeline: view()) {
+    [class*="on-enter-all--"] > * {
+      animation-name: enter-animate;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: view();
+      animation-range: var(--animate-range-start, entry 20%) var(--animate-range-end, entry 100%);
+    }
+    [class*="on-enter-all--"].on-enter--stagger > * {
+      animation-delay: calc(sibling-index() * var(--enter-stagger-interval, 5%));
+    }
+  }
+  @supports not (animation-timeline: view()) {
+    [class*="on-enter--"], [class*="on-enter-all--"] > * {
+      opacity: 1;
+      transform: none;
+      filter: none;
+    }
+  }
+  @supports (animation-timeline: view()) {
+    [class*="on-exit-all--"] > * {
+      animation-name: exit-animate;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: view();
+      animation-range: var(--exit-range-start, exit 0%) var(--exit-range-end, exit 80%);
+    }
+    [class*="on-exit-all--"].on-exit--stagger > * {
+      animation-delay: calc(sibling-index() * var(--exit-stagger-interval, 5%));
+    }
+  }
+  @supports not (animation-timeline: view()) {
+    [class*="on-exit--"], [class*="on-exit-all--"] > * {
+      opacity: 1;
+      transform: none;
+      filter: none;
+    }
+  }
+  [class*="on-visible-all--"].on-visible--stagger > * {
+    transition-delay: calc(sibling-index() * var(--visible-stagger-interval, 0.1s));
+  }
+  @media (prefers-reduced-motion: reduce) {
+    [class*="on-enter--"], [class*="on-enter-all--"] > *, [class*="on-exit--"], [class*="on-exit-all--"] > * {
+      animation: none !important;
+      opacity: 1;
+      transform: none;
+      filter: none;
+    }
+    [class*="on-visible--"], [class*="on-visible-all--"] > * {
+      transition: none !important;
+      opacity: 1;
+      translate: none;
+      scale: none;
+      filter: none;
+    }
+    [class*="on-hover--"] {
+      transition: none;
+    }
+    [class*="on-hover--"]:hover {
+      transform: none;
+      translate: none;
+      scale: none;
+      box-shadow: initial;
+      filter: none;
+    }
+  }
+  /* Feat: Is Background */
+  :has(> .is-bg) {
+    position: relative;
+    isolation: isolate;
+  }
+  :is(*, img, figure, picture).is-bg {
+    position: var(--bg-position, absolute) !important;
+    inset: var(--bg-inset, 0);
+    inline-size: var(--bg-width, 100%);
+    max-inline-size: 100%;
+    block-size: var(--bg-height, 100%);
+    border-radius: var(--bg-radius, 0);
+    object-fit: var(--bg-object-fit, cover);
+    object-position: var(--bg-object-position, center);
+    z-index: var(--bg-z-index, -2);
+    border-radius: var(--bg-radius, 0);
+    pointer-events: none;
+  }
+  :is(*, img, figure, picture).is-bg > img {
+    object-fit: var(--bg-object-fit, cover);
+    object-position: var(--bg-object-position, center);
+    inline-size: 100%;
+    block-size: 100%;
+  }
+}
+@layer acss-layer-utilities {
+  .content-grid > :is(*, img, figure, picture).is-bg {
+    grid-column: full;
+  }
+}
+/* Feat: Content Grid */
+:where(.content-grid) {
+  --full: minmax(var(--gutter), 1fr);
+  padding-inline: 0;
+  column-gap: 0 !important;
+  display: grid !important;
+  grid-template-columns: [full-start] var(--full) [feature-max-start] minmax(0, var(--feature-max-width, 100px)) [feature-start] minmax(0, var(--feature-width, 50px)) [content-start] min(var(--content-width), 100% - var(--gutter) * 2) [content-end] minmax(0, var(--feature-width, 50px)) [feature-end] minmax(0, var(--feature-max-width, 100px)) [feature-max-end] var(--full) [full-end];
+}
+:where(.content-grid) > :not(.content--feature, .content--feature-max, .content--full, .content--full-safe) {
+  width: 100%;
+  max-width: 100%;
+}
+:where(.content-grid) > :where(:not(.content--feature, .content--feature-max, .content--full, .content--full-safe)) {
+  grid-column: content;
+}
+.content--feature {
+  grid-column: feature;
+}
+.content--feature-max {
+  grid-column: feature-max;
+}
+.content--full {
+  grid-column: full;
+}
+.content--full-safe {
+  grid-column: full;
+  padding-inline: var(--gutter);
+}
+.content-grid:where(.content--full-safe) {
+  padding-inline: var(--gutter);
+}
+:is(.content--feature, .content--feature-max, .content--full, .content--full-safe):not(.content-grid--off :is(.content--feature, .content--feature-max, .content--full, .content--full-safe)) {
+  width: 100% !important;
+  max-width: 100%;
+}
+:is(.content--feature, .content--feature-max, .content--full, .content--full-safe) :is(figure img, picture img) {
+  width: 100%;
+}
+.content-grid:is([class*="padding--"], [class*="section--"], [class*="header--"]) {
+  padding-inline: 0;
+}
+/* Feat: Smart Spacing */
+body :where(p, h1, h2, h3, h4, h5, h6, ul, ol, li) {
+  margin-block: 0;
+}
+.smart-spacing-normalize :where(p, h1, h2, h3, h4, h5, h6, ul, ol, li) {
+  margin-block: 0;
+}
+.smart-spacing {
+  gap: 0 !important;
+}
+.smart-spacing > * + * {
+  margin-block-start: var(--flow-spacing, initial);
+  margin-block-end: 0;
+}
+.smart-spacing > * + :where(h1, h2, h3, h4, h5, h6) {
+  margin-block-start: var(--heading-spacing, var(--flow-spacing, initial));
+  margin-block-end: 0;
+}
+.smart-spacing > :where(* + h2) {
+  margin-block-start: var(--h2-spacing, var(--heading-spacing));
+  margin-block-end: 0;
+}
+.smart-spacing > :where(* + h3) {
+  margin-block-start: var(--h3-spacing, var(--heading-spacing));
+  margin-block-end: 0;
+}
+.smart-spacing > :where(* + h4) {
+  margin-block-start: var(--h4-spacing, var(--heading-spacing));
+  margin-block-end: 0;
+}
+.smart-spacing > :where(* + h5) {
+  margin-block-start: var(--h5-spacing, var(--heading-spacing));
+  margin-block-end: 0;
+}
+.smart-spacing > :where(* + h6) {
+  margin-block-start: var(--h6-spacing, var(--heading-spacing));
+  margin-block-end: 0;
+}
+.smart-spacing > * + p {
+  margin-block-start: var(--paragraph-spacing, var(--flow-spacing, initial));
+  margin-block-end: 0;
+}
+.smart-spacing > :is(* + ul, * + ol) {
+  margin-block: var(--list-spacing, var(--flow-spacing, initial));
+}
+.smart-spacing > :is(ul, ol) {
+  padding-inline-start: var(--list-indent-spacing, var(--flow-spacing, initial));
+}
+.smart-spacing > ul * + li, .smart-spacing > ol * + li {
+  margin-block-start: var(--list-item-spacing, var(--flow-spacing, initial));
+  margin-block-end: 0;
+}
+.smart-spacing > ul ul, .smart-spacing > ol ol, .smart-spacing > ul ol, .smart-spacing > ol ul {
+  margin-block: var(--nested-list-spacing, var(--list-item-spacing, initial));
+  padding-inline-start: var(--nested-list-indent-spacing, initial);
+}
+.smart-spacing > :is(ul, ol) :is(ul, ol) li {
+  margin-block-start: var(--nested-list-item-spacing, var(--list-item-spacing, initial));
+}
+.smart-spacing > * + figure, .smart-spacing > * + picture {
+  margin-block: var(--figure-spacing, var(--flow-spacing, initial));
+}
+.smart-spacing figcaption {
+  margin-block: var(--figcaption-spacing, var(--flow-spacing, initial));
+}
+.smart-spacing > * + blockquote:where(:not(figure > blockquote)) {
+  margin-block: var(--blockquote-spacing, var(--flow-spacing, initial));
+}
+.smart-spacing > blockquote * + * {
+  margin-block-start: var(--paragraph-spacing, var(--flow-spacing, initial));
+  margin-block-end: 0;
+}
+.smart-spacing > :is(figure, blockquote, ul, ol):where(:not(:first-child)) + * {
+  --paragraph-spacing: 0;
+  --flow-spacing: 0;
+}
+.smart-spacing--off :where(p, h1, h2, h3, h4, h5, h6, ul, ol, li) {
+  margin-block: 0;
+}
+/* Feat: Default Section Styles */
+#shadow-host-companion {
+  padding: 0;
+}

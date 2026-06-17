@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" class="scheme--dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bricks2Etch — From Bricks to Etch, without rebuilding from scratch</title>
+<meta name="description" content="Bricks2Etch is the first and only WordPress plugin that migrates Bricks Builder sites to Etch — global styles, templates, posts, media, fonts, and dynamic data through a guided wizard.">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+<!-- Design tokens (ACSS-aligned) + design-system components -->
+<link rel="stylesheet" href="assets/css/tokens/fonts.css">
+<link rel="stylesheet" href="assets/css/tokens/ds-colors.css">
+<link rel="stylesheet" href="assets/css/tokens/ds-typography.css">
+<link rel="stylesheet" href="assets/css/tokens/ds-spacing.css">
+<link rel="stylesheet" href="assets/css/tokens/ds-base.css">
+<link rel="stylesheet" href="assets/css/tokens/acss-tokens.css">
+<link rel="stylesheet" href="assets/css/ds.css">
+<!-- Marketing styles -->
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-accent="1">
+
+<div class="mkt screen">
+
+  <!-- ── NAV ─────────────────────────────────────────────── -->
+  <header class="mkt-nav">
+    <div class="mkt-container mkt-nav__inner">
+      <a class="mkt-brand" href="#top"><img src="assets/img/etch-icon.svg" alt="" width="30" height="30" style="border-radius:7px"><span class="mkt-wordmark">Bricks<em>2</em>Etch</span></a>
+      <nav class="mkt-nav__links">
+        <a class="mkt-nav__link" href="#features">Features</a>
+        <a class="mkt-nav__link" href="#benefits">Why</a>
+        <a class="mkt-nav__link" href="#pricing">Pricing</a>
+        <a class="mkt-nav__link" href="#faq">FAQ</a>
+      </nav>
+      <div class="mkt-nav__actions">
+        <a class="mkt-nav__account" data-checkout><i data-lucide="user-round"></i>Account</a>
+        <button class="b2e-btn b2e-btn--primary b2e-btn--sm" data-checkout><span>Buy now</span><span class="b2e-btn__icon"><i data-lucide="arrow-right"></i></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── HERO ────────────────────────────────────────────── -->
+  <section class="mkt-hero" id="top">
+    <div class="mkt-container mkt-hero__grid">
+      <div class="mkt-hero__copy">
+        <span class="mkt-eyebrow"><i data-lucide="arrow-right-left"></i>The only Bricks → Etch migration</span>
+        <h1 class="mkt-hero__title">From Bricks to Etch — <span class="mkt-hero__grad">without rebuilding from scratch.</span></h1>
+        <p class="mkt-hero__sub">
+          Migrate global styles, templates, posts, media, custom fonts, and dynamic data through a
+          guided WordPress wizard — with cleaner exported CSS/HTML, dependable media handling, and an
+          admin UI built for long runs.
+        </p>
+        <div class="mkt-hero__cta">
+          <button class="b2e-btn b2e-btn--primary b2e-btn--lg" data-checkout><span>Get Bricks2Etch</span><span class="b2e-btn__icon"><i data-lucide="arrow-right"></i></span></button>
+          <a class="b2e-btn b2e-btn--ghost b2e-btn--lg" href="#how"><span class="b2e-btn__icon"><i data-lucide="play"></i></span><span>See it in action</span></a>
+        </div>
+        <div class="mkt-hero__meta">
+          <span class="mkt-hero__meta-item"><i data-lucide="badge-check"></i>€99 · pay once, unlimited sites</span>
+          <span class="mkt-hero__meta-item"><i data-lucide="shield-check"></i>JWT-secured site pairing</span>
+        </div>
+      </div>
+      <div class="mkt-hero__visual">
+        <div class="mkt-mock">
+          <div class="mkt-mock__bar">
+            <span class="mkt-mock__dot"></span><span class="mkt-mock__dot"></span><span class="mkt-mock__dot"></span>
+            <span class="mkt-mock__url"><i data-lucide="lock"></i>acme-etch.dev/wp-admin/admin.php?page=bricks2etch</span>
+          </div>
+          <div class="mkt-mock__preview" id="hero-preview">
+            <iframe class="mkt-mock__frame" id="hero-frame" src="plugin.html" title="Bricks2Etch plugin preview" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURES ────────────────────────────────────────── -->
+  <section class="mkt-section" id="features">
+    <div class="mkt-container">
+      <div class="mkt-section__head">
+        <span class="mkt-eyebrow">Features</span>
+        <h2 class="mkt-section__title">Everything you need to move Bricks sites to Etch</h2>
+        <p class="mkt-section__lead">
+          Bricks2Etch carries structure and work from Bricks into Etch — global styles, templates,
+          posts, media, field data, and components — in one coordinated workflow.
+        </p>
+      </div>
+      <div class="mkt-features">
+        <div class="b2e-card"><div class="b2e-card__body"><span class="b2e-card__icon"><i data-lucide="wand-sparkles"></i></span><h3 class="b2e-card__title">Guided migration wizard</h3><p class="b2e-card__desc">Connect your Bricks source and Etch target, map posts and templates, set options, and run — without rebuilding from scratch.</p></div></div>
+        <div class="b2e-card"><div class="b2e-card__body"><span class="b2e-card__icon"><i data-lucide="sliders-horizontal"></i></span><h3 class="b2e-card__title">Fine-grained control</h3><p class="b2e-card__desc">Per-post targets, per-template toggles, exclusions for meta and posts — so only what you intend crosses over.</p></div></div>
+        <div class="b2e-card"><div class="b2e-card__body"><span class="b2e-card__icon"><i data-lucide="shield-check"></i></span><h3 class="b2e-card__title">Secure site pairing</h3><p class="b2e-card__desc">Time-limited, JWT-based pairing between two WordPress installs — designed for staging, production, and agency workflows.</p></div></div>
+        <div class="b2e-card"><div class="b2e-card__body"><span class="b2e-card__icon"><i data-lucide="database"></i></span><h3 class="b2e-card__title">Dynamic data &amp; fields</h3><p class="b2e-card__desc">ACF, Meta Box, and JetEngine-style flows and attachment-loop context are handled with sensible remaps and exclusions.</p></div></div>
+        <div class="b2e-card"><div class="b2e-card__body"><span class="b2e-card__icon"><i data-lucide="images"></i></span><h3 class="b2e-card__title">Reliable media</h3><p class="b2e-card__desc">Batched uploads with automatic rest_route retry when /wp-json/ returns 404, plus slug-based dedupe.</p></div></div>
+        <div class="b2e-card"><div class="b2e-card__body"><span class="b2e-card__icon"><i data-lucide="rotate-cw"></i></span><h3 class="b2e-card__title">Idempotent &amp; re-runnable</h3><p class="b2e-card__desc">Safer retries on large sites. Progress and logging show exactly what ran and what is left.</p></div></div>
+      </div>
+      <div class="mkt-acss">
+        <span class="b2e-badge b2e-badge--etch b2e-badge--sm"><i data-lucide="check"></i>ACSS v3 &amp; v4</span>
+        <p class="mkt-acss__note">Automatic.css migrates cleanly — legacy ACSS 3 values are normalised and mapped to the ACSS 4 scale and tokens.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ────────────────────────────────────── -->
+  <section class="mkt-section mkt-section--alt" id="how">
+    <div class="mkt-container">
+      <div class="mkt-section__head">
+        <span class="mkt-eyebrow"><i data-lucide="mouse-pointer-click"></i>How it works</span>
+        <h2 class="mkt-section__title">The whole migration, in one guided wizard</h2>
+        <p class="mkt-section__lead">This is the actual plugin. It’s playing through the workflow on its own — click any step to take over.</p>
+      </div>
+      <div class="mkt-how">
+        <div class="mkt-how__steps" id="how-steps">
+          <button class="mkt-how__play" id="how-play"><i data-lucide="pause"></i><span>Auto-playing — pause</span></button>
+          <button class="mkt-howstep is-on" data-step="connect">
+            <span class="mkt-howstep__num">1</span>
+            <span class="mkt-howstep__body"><span class="mkt-howstep__label"><i data-lucide="link"></i>Pair your sites</span><span class="mkt-howstep__desc">A time-limited, JWT-secured connection between the Bricks source and Etch target.</span></span>
+          </button>
+          <button class="mkt-howstep" data-step="select">
+            <span class="mkt-howstep__num">2</span>
+            <span class="mkt-howstep__body"><span class="mkt-howstep__label"><i data-lucide="list-checks"></i>Select &amp; map</span><span class="mkt-howstep__desc">Pick content, templates, fields, fonts and media — map each post type to Etch.</span></span>
+          </button>
+          <button class="mkt-howstep" data-step="migrate">
+            <span class="mkt-howstep__num">3</span>
+            <span class="mkt-howstep__body"><span class="mkt-howstep__label"><i data-lucide="play"></i>Run the migration</span><span class="mkt-howstep__desc">Live progress, phase-by-phase logging, and a re-runnable workflow.</span></span>
+          </button>
+          <button class="mkt-howstep" data-step="post">
+            <span class="mkt-howstep__num">4</span>
+            <span class="mkt-howstep__body"><span class="mkt-howstep__label"><i data-lucide="flag-triangle-right"></i>Review on Etch</span><span class="mkt-howstep__desc">QA the queued items on the target, then go live with confidence.</span></span>
+          </button>
+          <a class="mkt-how__open" href="plugin.html" target="_blank" rel="noopener"><i data-lucide="external-link"></i>Open the full plugin prototype</a>
+        </div>
+        <div class="mkt-how__frame">
+          <div class="mkt-mock__bar">
+            <span class="mkt-mock__dot"></span><span class="mkt-mock__dot"></span><span class="mkt-mock__dot"></span>
+            <span class="mkt-mock__url"><i data-lucide="lock"></i>acme-etch.dev/wp-admin/admin.php?page=bricks2etch</span>
+          </div>
+          <div class="mkt-how__preview" id="how-preview">
+            <iframe class="mkt-how__iframe" id="how-frame" src="plugin.html" title="Bricks2Etch plugin"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BENEFITS ────────────────────────────────────────── -->
+  <section class="mkt-section mkt-section--alt" id="benefits">
+    <div class="mkt-container mkt-benefits">
+      <div class="mkt-benefits__main">
+        <span class="mkt-eyebrow">Benefits</span>
+        <h2 class="mkt-section__title">Why Bricks2Etch exists</h2>
+        <p class="mkt-benefits__lead">
+          Bricks2Etch is the first and only WordPress plugin built to migrate Bricks Builder sites
+          to Etch. Etch does not offer a native Bricks import — <strong>without Bricks2Etch, the only
+          path is a manual rebuild</strong> on the Etch site.
+        </p>
+        <ul class="mkt-checklist">
+          <li class="mkt-checklist__item"><i data-lucide="check"></i>Purpose-built for this builder pair — one plugin, one workflow.</li>
+          <li class="mkt-checklist__item"><i data-lucide="check"></i>From global classes and templates to posts, media, fonts, and dynamic data.</li>
+          <li class="mkt-checklist__item"><i data-lucide="check"></i>Template phase before posts, CSS hygiene, and safeguards for PHP limits.</li>
+        </ul>
+      </div>
+      <div class="mkt-benefits__aside">
+        <div class="b2e-callout b2e-callout--warning">
+          <span class="b2e-callout__icon"><i data-lucide="triangle-alert"></i></span>
+          <div class="b2e-callout__body">
+            <div class="b2e-callout__title">Honest expectations</div>
+            <div class="b2e-callout__text">Bricks2Etch saves you from rebuilding everything by hand — but it is not a guarantee of a perfect site on the first pass. Unusual setups, heavy custom code, or third-party add-ons may need manual review. Always plan time for QA on the Etch site before you call the project done.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PRICING ─────────────────────────────────────────── -->
+  <section class="mkt-section" id="pricing">
+    <div class="mkt-container">
+      <div class="mkt-section__head">
+        <span class="mkt-eyebrow">Pricing</span>
+        <h2 class="mkt-section__title">Migrate Bricks to Etch — pay once, use unlimited</h2>
+        <p class="mkt-section__lead">No subscriptions, no feature tiers — just Bricks2Etch LTD, built for serious migrations.</p>
+      </div>
+      <div class="mkt-pricing">
+        <div class="mkt-price-card">
+          <div class="mkt-price-card__top">
+            <div>
+              <div class="mkt-price-card__name">Bricks2Etch <span class="b2e-badge b2e-badge--etch b2e-badge--sm b2e-badge--solid">LTD</span></div>
+              <p class="mkt-price-card__desc">Pay once and use Bricks2Etch on <strong>unlimited</strong> production websites.</p>
+            </div>
+            <div class="mkt-price-card__price">
+              <span class="mkt-price-card__amount">€99</span>
+              <span class="mkt-price-card__per">/ LTD</span>
+            </div>
+          </div>
+          <ul class="mkt-checklist mkt-checklist--tight">
+            <li class="mkt-checklist__item"><i data-lucide="check"></i>Full Bricks → Etch migration — content, templates, global styles, and structure</li>
+            <li class="mkt-checklist__item"><i data-lucide="check"></i>Media &amp; attachments handled as part of the migration workflow</li>
+            <li class="mkt-checklist__item"><i data-lucide="check"></i>Full ACF &amp; Meta Box migration — CPTs, custom fields, options pages</li>
+            <li class="mkt-checklist__item"><i data-lucide="check"></i>Progress &amp; logging — see what ran and what is left</li>
+            <li class="mkt-checklist__item"><i data-lucide="check"></i>Idempotent / re-runnable workflows — safer retries on large sites</li>
+            <li class="mkt-checklist__item"><i data-lucide="check"></i>One payment, LTD — use on unlimited production websites</li>
+          </ul>
+          <button class="b2e-btn b2e-btn--primary b2e-btn--lg b2e-btn--full" data-checkout><span>Buy Bricks2Etch</span><span class="b2e-btn__icon"><i data-lucide="arrow-right"></i></span></button>
+          <p class="mkt-price-card__fine"><i data-lucide="lock"></i>Secure checkout via SureCart · payments via Mollie</p>
+        </div>
+        <aside class="mkt-pricing__note">
+          <div class="mkt-pricing__note-row"><i data-lucide="info"></i><span>Requires an Etch license on the target site. Licenses at <a href="https://etchwp.com">etchwp.com</a>.</span></div>
+          <div class="mkt-pricing__note-row"><i data-lucide="server"></i><span>You need two WordPress installs: a Bricks source and an Etch target.</span></div>
+          <div class="mkt-pricing__note-row"><i data-lucide="git-branch"></i><span>Migrate to staging, QA, then go live — your Bricks source stays untouched.</span></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ─────────────────────────────────────────────── -->
+  <section class="mkt-section mkt-section--alt" id="faq">
+    <div class="mkt-container mkt-faq">
+      <div class="mkt-section__head mkt-section__head--left">
+        <span class="mkt-eyebrow">FAQ</span>
+        <h2 class="mkt-section__title">Got questions? We’ve got answers.</h2>
+      </div>
+      <div class="mkt-faq__list" id="faq-list">
+        <div class="mkt-faq__item is-open">
+          <button class="mkt-faq__q" aria-expanded="true"><span>What do I need technically to run a migration?</span><i data-lucide="minus"></i></button>
+          <div class="mkt-faq__a" style="max-height:320px"><p class="mkt-faq__answer">Two separate WordPress installs: a Bricks source site and an Etch target site, each meeting the WordPress and PHP requirements. Install Bricks2Etch on both. Pairing uses the target URL and migration key from the Etch target site.</p></div>
+        </div>
+        <div class="mkt-faq__item">
+          <button class="mkt-faq__q" aria-expanded="false"><span>Can I install Etch on top of my existing live Bricks site?</span><i data-lucide="plus"></i></button>
+          <div class="mkt-faq__a" style="max-height:0"><p class="mkt-faq__answer">No — for a planned switch you typically set up Etch on a separate staging or target site, migrate there, then go live after quality checks. Your Bricks source stays untouched until you are ready, and risk stays lower.</p></div>
+        </div>
+        <div class="mkt-faq__item">
+          <button class="mkt-faq__q" aria-expanded="false"><span>Do I need an Etch license?</span><i data-lucide="plus"></i></button>
+          <div class="mkt-faq__a" style="max-height:0"><p class="mkt-faq__answer">Yes. Etch runs on the target site. Without Etch on the target there is no meaningful migration to Etch. Licenses and details at etchwp.com.</p></div>
+        </div>
+        <div class="mkt-faq__item">
+          <button class="mkt-faq__q" aria-expanded="false"><span>Will everything migrate perfectly 1:1?</span><i data-lucide="plus"></i></button>
+          <div class="mkt-faq__a" style="max-height:0"><p class="mkt-faq__answer">No — no migration can guarantee 100% perfection. Bricks2Etch reliably moves a large share of structure, styles, content, media, and field data. Real sites can still need edge-case follow-up and QA — that is normal.</p></div>
+        </div>
+        <div class="mkt-faq__item">
+          <button class="mkt-faq__q" aria-expanded="false"><span>What about sliders, tabs, accordions, Frames, or add-ons?</span><i data-lucide="plus"></i></button>
+          <div class="mkt-faq__a" style="max-height:0"><p class="mkt-faq__answer">Interactive specialty elements often do not land as fully finished Etch-native widgets. Plan a little follow-up — many building blocks are quick to add from patterns.etchwp.com, then tune styling to match your brand.</p></div>
+        </div>
+        <div class="mkt-faq__item">
+          <button class="mkt-faq__q" aria-expanded="false"><span>What about Automatic.css (ACSS)?</span><i data-lucide="plus"></i></button>
+          <div class="mkt-faq__a" style="max-height:0"><p class="mkt-faq__answer">ACSS v3 and v4 both migrate cleanly into Etch. Bricks2Etch normalises legacy ACSS 3 values and maps them to what ACSS 4 expects, so your CSS lines up with the current scale and tokens.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ──────────────────────────────────────────── -->
+  <footer class="mkt-footer" id="footer">
+    <div class="mkt-container mkt-footer__inner">
+      <div class="mkt-footer__brand">
+        <a class="mkt-brand" href="#top"><img src="assets/img/etch-icon.svg" alt="" width="28" height="28" style="border-radius:6px"><span class="mkt-wordmark">Bricks<em>2</em>Etch</span></a>
+        <p class="mkt-footer__tag">The first and only Bricks → Etch migration plugin for WordPress.</p>
+        <button class="b2e-btn b2e-btn--primary b2e-btn--sm" data-checkout><span>Get Bricks2Etch — €99</span><span class="b2e-btn__icon"><i data-lucide="arrow-right"></i></span></button>
+      </div>
+      <div class="mkt-footer__cols">
+        <div class="mkt-footer__col">
+          <h4 class="mkt-footer__col-title">Product</h4>
+          <a class="mkt-footer__col-link" href="#features">Features</a><a class="mkt-footer__col-link" href="#pricing">Pricing</a><a class="mkt-footer__col-link" href="#faq">FAQ</a><a class="mkt-footer__col-link" data-checkout>Account</a>
+        </div>
+        <div class="mkt-footer__col">
+          <h4 class="mkt-footer__col-title">Legal</h4>
+          <a class="mkt-footer__col-link" href="#">Cancellation &amp; Refund</a><a class="mkt-footer__col-link" href="#">Legal Notice / Imprint</a><a class="mkt-footer__col-link" href="#">Privacy Policy</a><a class="mkt-footer__col-link" href="#">Terms &amp; Conditions</a>
+        </div>
+        <div class="mkt-footer__col">
+          <h4 class="mkt-footer__col-title">Ecosystem</h4>
+          <a class="mkt-footer__col-link" href="https://etchwp.com">Etch</a><a class="mkt-footer__col-link" href="https://patterns.etchwp.com">Etch Patterns</a><a class="mkt-footer__col-link" href="https://docs.automaticcss.com">Automatic.css</a>
+        </div>
+      </div>
+    </div>
+    <div class="mkt-container mkt-footer__base">
+      <span>Copyright © 2026 Bricks2Etch</span>
+      <span class="mkt-footer__made">Built for serious WordPress migrations</span>
+    </div>
+  </footer>
+
+</div>
+
+<!-- Checkout + full-screen plugin mount here -->
+<div id="overlay-root"></div>
+
+<script src="assets/js/vendor/lucide.min.js"></script>
+<script src="assets/js/ds-components.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

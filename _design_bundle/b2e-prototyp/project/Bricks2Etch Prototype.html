@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bricks2Etch — Prototype</title>
+
+<!-- Design tokens -->
+<link rel="stylesheet" href="_ds/bricks2etch-design-system-22a2a0b2-61d3-4c49-bc53-b15d4e5f32a9/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/bricks2etch-design-system-22a2a0b2-61d3-4c49-bc53-b15d4e5f32a9/tokens/colors.css">
+<link rel="stylesheet" href="_ds/bricks2etch-design-system-22a2a0b2-61d3-4c49-bc53-b15d4e5f32a9/tokens/typography.css">
+<link rel="stylesheet" href="_ds/bricks2etch-design-system-22a2a0b2-61d3-4c49-bc53-b15d4e5f32a9/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/bricks2etch-design-system-22a2a0b2-61d3-4c49-bc53-b15d4e5f32a9/tokens/base.css">
+<link rel="stylesheet" href="_ds/bricks2etch-design-system-22a2a0b2-61d3-4c49-bc53-b15d4e5f32a9/styles.css">
+<!-- Prototype styles -->
+<link rel="stylesheet" href="app/acss-tokens.css">
+<link rel="stylesheet" href="app/styles.css">
+</head>
+<body>
+<div id="app"></div>
+
+<!-- React + Babel + icons -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+<!-- Design system bundle -->
+<script src="_ds/bricks2etch-design-system-22a2a0b2-61d3-4c49-bc53-b15d4e5f32a9/_ds_bundle.js"></script>
+
+<!-- Shared data (plain JS) -->
+<script src="app/data.js"></script>
+
+<!-- App (Babel/JSX) -->
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="app/Marketing.jsx"></script>
+<script type="text/babel" src="app/App.jsx"></script>
+
+<!-- Bundler thumbnail -->
+<template id="__bundler_thumbnail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#1D1D1B"/>
+  <rect x="20" y="30" width="22" height="22" rx="5" fill="#E6B54A"/>
+  <rect x="58" y="48" width="22" height="22" rx="5" fill="#69E7E0"/>
+  <path d="M44 41 L58 41 M58 41 L53 36 M58 41 L53 46" stroke="#cbd5e1" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</template>
+
+</body>
+</html>

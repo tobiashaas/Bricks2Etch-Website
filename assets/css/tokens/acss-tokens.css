@@ -1,0 +1,130 @@
+/* ============================================================
+   Bricks2Etch — ACSS design tokens
+   ------------------------------------------------------------
+   The marketing website CSS is authored 1:1 against the
+   Automatic.css (ACSS) framework variable names (--primary,
+   --secondary, --text-color, --space-*, --text-*, --radius …)
+   so it drops straight into the live Etch + ACSS site.
+
+   ON THE LIVE SITE these variables are supplied by the site's
+   generated automatic.css (see assets/css/vendor/automatic.css
+   for the framework rules). For this standalone build they are
+   defined here with values that mirror the ACSS configuration —
+   so the page renders identically without the WordPress stack.
+
+   THEME: ACSS 4 uses CSS light-dark(). Default = DARK; the light
+   theme is opt-in via color-scheme (.scheme--light / a
+   [data-theme="light"] scope). All theme-aware tokens resolve
+   from color-scheme, so one toggle flips the whole site.
+
+   Brand: Etch = --primary (teal) · Bricks = --secondary (yellow).
+   ============================================================ */
+
+/* Default DARK; .scheme--light / .scheme--dark mirror ACSS */
+:root { color-scheme: dark; }
+.scheme--light { color-scheme: light; }
+.scheme--dark  { color-scheme: dark; }
+
+:root {
+  /* Brand accent hook — drives ACSS --primary + the DS bundle tokens.
+     Default = Etch teal. */
+  --b2e-accent: oklch(0.9 0.12 185);
+
+  /* ---- Fixed scale stops (same in both themes) ---- */
+  --white:          oklch(1 0 0);
+  --black:          oklch(0 0 0);
+  --bg-ultra-light: oklch(1 0 0);
+  --bg-light:       oklch(0.972 0.003 286);
+  --bg-dark:        oklch(0.232007 0.005715 285.945915);
+  --bg-ultra-dark:  oklch(0.174417 0.006149 285.744965);
+  --neutral-dark:       oklch(0.371495 0 89.875563);
+  --neutral-ultra-dark: oklch(0.217787 0 89.875562);
+
+  /* ---- Brand — theme-aware (deeper teal on light for contrast, bright on dark) ---- */
+  --primary:             light-dark(oklch(0.62 0.085 195), oklch(0.9 0.12 185));
+  --primary-hover:       light-dark(oklch(0.55 0.08 197), oklch(0.931651 0.082685 186.44));
+  --primary-light:       color-mix(in oklch, oklch(0.9 0.12 185) 60%, var(--white));
+  --primary-ultra-light: color-mix(in oklch, oklch(0.9 0.12 185) 16%, var(--white));
+  --primary-dark:        light-dark(oklch(0.5 0.075 198), oklch(0.78 0.1 190));
+  --primary-ultra-dark:  oklch(0.4 0.06 200);
+  --primary-trans-10:    color-mix(in oklch, var(--primary) 14%, transparent);
+  --primary-trans-50:    color-mix(in oklch, var(--primary) 48%, transparent);
+
+  --secondary:             oklch(0.85 0.16 92);
+  --secondary-hover:       oklch(0.8 0.15 90);
+  --secondary-light:       color-mix(in oklch, var(--secondary) 60%, var(--white));
+  --secondary-ultra-light: color-mix(in oklch, var(--secondary) 18%, var(--white));
+  --secondary-dark:        light-dark(oklch(0.58 0.13 78), oklch(0.82 0.15 88));
+  --secondary-ultra-dark:  oklch(0.45 0.1 78);
+  --secondary-trans-10:    color-mix(in oklch, var(--secondary) 16%, transparent);
+  --secondary-trans-50:    color-mix(in oklch, var(--secondary) 48%, transparent);
+
+  /* ---- Theme-aware text (ACSS-native names) ---- */
+  --text-color:       light-dark(oklch(0.33 0.006 286), color-mix(in oklch, var(--white) 86%, transparent));
+  --heading-color:    light-dark(oklch(0.24 0.006 286), oklch(0.96 0 0));
+  --text-dark-muted:  light-dark(oklch(0.52 0.008 286), color-mix(in oklch, var(--white) 62%, transparent));
+  --text-dark:        oklch(0.24 0.006 286);
+  --text-light:       oklch(0.96 0 0);
+  --text-light-muted: color-mix(in oklch, var(--white) 72%, transparent);
+
+  /* ---- Theme-aware semantic surfaces (site layer, composed from ACSS stops via light-dark) ---- */
+  --page:            light-dark(var(--bg-ultra-light), var(--bg-ultra-dark));
+  --surface:         light-dark(var(--white), var(--bg-dark));
+  --surface-alt:     light-dark(var(--bg-light), oklch(0.205 0.006 286));
+  --hairline:        light-dark(oklch(0.88 0.005 286), color-mix(in oklch, var(--white) 15%, transparent));
+  --hairline-subtle: light-dark(oklch(0.93 0.004 286), color-mix(in oklch, var(--white) 9%, transparent));
+  --muted-2:         light-dark(oklch(0.64 0.008 286), color-mix(in oklch, var(--white) 40%, transparent));
+
+  /* ---- Status ---- */
+  --success: oklch(0.6 0.17 148);
+  --warning: oklch(0.7 0.15 78);
+  --danger:  oklch(0.62 0.2 21);
+  --info:    oklch(0.68 0.12 212);
+  --success-trans-10: color-mix(in oklch, var(--success) 14%, transparent);
+  --warning-trans-10: color-mix(in oklch, var(--warning) 20%, transparent);
+  --danger-trans-10:  color-mix(in oklch, var(--danger) 14%, transparent);
+  --info-trans-10:    color-mix(in oklch, var(--info) 14%, transparent);
+
+  /* ---- Type scale (ACSS --text-*) ---- */
+  --text-xs:  0.78rem;
+  --text-s:   0.875rem;
+  --text-m:   1rem;
+  --text-l:   1.15rem;
+  --text-xl:  1.45rem;
+  --text-xxl: 2rem;
+
+  /* ---- Radius (ACSS single radius) ---- */
+  --radius:      8px;
+  --radius-pill: 999px;
+
+  /* ---- Fonts ---- */
+  --text-font-family:    "Clash Grotesk", system-ui, -apple-system, sans-serif;
+  --heading-font-family: "Clash Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono:           ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* ---- Spacing (ACSS --space-*) ---- */
+  --space-xs: 8px;  --space-s: 12px; --space-m: 16px;
+  --space-l: 24px;  --space-xl: 32px; --space-xxl: 48px;
+
+  /* ---- Motion + elevation ---- */
+  --dur-fast: 120ms; --dur-base: 200ms; --dur-slow: 300ms;
+  --ease-out: var(--ease-smooth, cubic-bezier(0.4, 0, 0.2, 1));
+  --tracking-caps: 0.08em;
+  --shadow-xs: light-dark(0 1px 2px rgba(20,22,30,.06), 0 1px 2px rgba(0,0,0,.4));
+  --shadow-sm: light-dark(0 2px 6px rgba(20,22,30,.07), 0 2px 8px rgba(0,0,0,.45));
+  --shadow-md: light-dark(0 8px 24px rgba(20,22,30,.09), 0 10px 30px rgba(0,0,0,.5));
+  --shadow-lg: light-dark(0 18px 48px rgba(20,22,30,.12), 0 20px 50px rgba(0,0,0,.55));
+  --shadow-xl: light-dark(0 28px 64px rgba(20,22,30,.16), 0 28px 64px rgba(0,0,0,.6));
+  --focus-color: color-mix(in oklch, var(--primary) 55%, transparent);
+}
+
+/* Brand accent override hook — drives ACSS --primary and the DS bundle tokens
+   from a single custom property (--b2e-accent). Set data-accent on a wrapper. */
+[data-accent] {
+  --primary: var(--b2e-accent);
+  --primary-hover: var(--b2e-accent);
+  --efs-primary: var(--b2e-accent);
+  --efs-primary-hover: var(--b2e-accent);
+  --accent: var(--b2e-accent);
+  --accent-hover: var(--b2e-accent);
+}

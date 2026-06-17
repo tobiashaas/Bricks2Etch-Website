@@ -1,0 +1,129 @@
+/* ============================================================
+   Bricks2Etch — Color tokens
+   Canonical --efs-* tokens are mirrored VERBATIM from the
+   product (assets/css/efs-tokens.css) so this system == prod.
+   DARK is the DEFAULT (the product is a dark teal-on-charcoal
+   admin app). [data-theme="light"] is the optional light scope
+   used by light marketing surfaces.
+   Brand: Etch teal #69E7E0 (primary/target) · Bricks yellow
+   (source) · cool charcoal bases · status red/amber/blue/green.
+   ============================================================ */
+
+:root {
+  /* ---- Canonical EFS palette (verbatim from product) ------ */
+  --efs-primary:            oklch(0.9 0.12 185);
+  --efs-primary-hover:      oklch(0.931651 0.082685 186.440597);
+
+  --efs-base:               oklch(0.274 0.007 286);
+  --efs-base-hover:         oklch(0.294706 0.007177 285.951146);
+  --efs-base-ultra-light:   oklch(0.958712 0.002659 286.34958);
+  --efs-base-light:         oklch(0.819588 0.01109 286.152502);
+  --efs-base-dark:          oklch(0.232007 0.005715 285.945915);
+  --efs-base-ultra-dark:    oklch(0.174417 0.006149 285.744965);
+
+  --efs-neutral:            oklch(0 0 0);
+  --efs-neutral-ultra-light: oklch(0.961151 0 89.875563);
+  --efs-neutral-light:      oklch(0.885305 0 89.875563);
+  --efs-neutral-dark:       oklch(0.371495 0 89.875563);
+  --efs-neutral-ultra-dark: oklch(0.217787 0 89.875562);
+
+  --efs-white:   oklch(1 0 0);
+  --efs-black:   oklch(0 0 0);
+  --efs-danger:  oklch(0.592 0.202 21);   --efs-danger-hover:  oklch(0.647782 0.168191 17.359672);
+  --efs-warning: oklch(0.844 0.172 85);   --efs-warning-hover: oklch(0.866525 0.165085 88.747762);
+  --efs-info:    oklch(0.655 0.11 212);   --efs-info-hover:    oklch(0.731428 0.12334 211.99003);
+  --efs-success: oklch(0.64 0.175 147);   --efs-success-hover: oklch(0.714937 0.197865 146.441783);
+
+  /* Bricks source brand (yellow) — the "from" side of a migration */
+  --efs-bricks:  oklch(0.85 0.16 92);     /* ≈ Bricks icon yellow */
+
+  /* Deeper teal for accents/links on light surfaces */
+  --efs-primary-ink: oklch(0.62 0.085 195);
+
+  /* ========================================================
+     Semantic aliases — DARK theme (DEFAULT · the product)
+     ======================================================== */
+  --bg-app:       var(--efs-base-ultra-dark);
+  --bg-subtle:    var(--efs-base-dark);
+  --bg-muted:     var(--efs-base);
+  --surface-card:   var(--efs-base-dark);
+  --surface-raised: var(--efs-base);
+  --surface-sunken: var(--efs-base-ultra-dark);
+  --surface-inset:  #0c0d11;
+
+  --text-strong:  var(--efs-neutral-ultra-light);
+  --text-body:    color-mix(in oklch, var(--efs-white) 86%, transparent);
+  --text-muted:   color-mix(in oklch, var(--efs-white) 62%, transparent);
+  --text-subtle:  var(--efs-base-light);
+  --text-inverse: var(--efs-base-ultra-dark);
+  --text-link:    var(--efs-primary);
+  --text-on-accent: var(--efs-black);
+
+  --border-subtle:  color-mix(in oklch, var(--efs-white) 9%, transparent);
+  --border-default: color-mix(in oklch, var(--efs-white) 15%, transparent);
+  --border-strong:  color-mix(in oklch, var(--efs-white) 24%, transparent);
+
+  --accent:        var(--efs-primary);
+  --accent-hover:  var(--efs-primary-hover);
+  --accent-active: var(--efs-primary-hover);
+  --accent-ink:    var(--efs-primary); /* teal reads fine on dark */
+  --accent-subtle: color-mix(in oklch, var(--efs-primary) 14%, transparent);
+  --accent-border: color-mix(in oklch, var(--efs-primary) 50%, transparent);
+  --accent-fg:     var(--efs-black);
+
+  --source:        var(--efs-bricks);
+  --source-ink:    var(--efs-bricks);
+  --source-subtle: color-mix(in oklch, var(--efs-bricks) 16%, transparent);
+  --source-border: color-mix(in oklch, var(--efs-bricks) 45%, transparent);
+
+  --success: var(--efs-success); --success-subtle: color-mix(in oklch, var(--efs-success) 16%, transparent);
+  --warning: var(--efs-warning); --warning-subtle: color-mix(in oklch, var(--efs-warning) 18%, transparent);
+  --danger:  var(--efs-danger);  --danger-subtle:  color-mix(in oklch, var(--efs-danger) 20%, transparent);
+  --info:    var(--efs-info);    --info-subtle:    color-mix(in oklch, var(--efs-info) 16%, transparent);
+
+  --focus-ring-color: color-mix(in oklch, var(--efs-primary) 55%, transparent);
+}
+
+/* ==========================================================
+   LIGHT theme — optional, for light marketing surfaces only
+   (apply [data-theme="light"] on the page root / a subtree)
+   ========================================================== */
+[data-theme="light"] {
+  --bg-app:       var(--efs-white);
+  --bg-subtle:    oklch(0.972 0.003 286);
+  --bg-muted:     var(--efs-base-ultra-light);
+  --surface-card:   var(--efs-white);
+  --surface-raised: var(--efs-white);
+  --surface-sunken: oklch(0.972 0.003 286);
+  --surface-inset:  var(--efs-base-ultra-dark);
+
+  --text-strong:  oklch(0.24 0.006 286);
+  --text-body:    oklch(0.33 0.006 286);
+  --text-muted:   oklch(0.52 0.008 286);
+  --text-subtle:  oklch(0.64 0.008 286);
+  --text-inverse: var(--efs-neutral-ultra-light);
+  --text-link:    var(--efs-primary-ink);
+  --text-on-accent: var(--efs-black);
+
+  --border-subtle:  oklch(0.93 0.004 286);
+  --border-default: oklch(0.88 0.005 286);
+  --border-strong:  oklch(0.80 0.006 286);
+
+  --accent:        var(--efs-primary);
+  --accent-hover:  var(--efs-primary-hover);
+  --accent-active: oklch(0.84 0.115 188);
+  --accent-ink:    var(--efs-primary-ink);
+  --accent-subtle: color-mix(in oklch, var(--efs-primary) 16%, var(--efs-white));
+  --accent-border: color-mix(in oklch, var(--efs-primary) 45%, transparent);
+  --accent-fg:     var(--efs-black);
+
+  --source:        var(--efs-bricks);
+  --source-ink:    oklch(0.58 0.13 78);
+  --source-subtle: color-mix(in oklch, var(--efs-bricks) 18%, var(--efs-white));
+  --source-border: color-mix(in oklch, var(--efs-bricks) 50%, transparent);
+
+  --success: oklch(0.55 0.16 148); --success-subtle: color-mix(in oklch, var(--efs-success) 14%, var(--efs-white));
+  --warning: oklch(0.62 0.14 70);  --warning-subtle: color-mix(in oklch, var(--efs-warning) 22%, var(--efs-white));
+  --danger:  var(--efs-danger);    --danger-subtle:  color-mix(in oklch, var(--efs-danger) 12%, var(--efs-white));
+  --info:    var(--efs-info);      --info-subtle:    color-mix(in oklch, var(--efs-info) 14%, var(--efs-white));
+}
